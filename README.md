@@ -36,3 +36,9 @@ Or try the **[Live AI-Token Rewriter, Token-Diet Calculator & Multi-Model Failov
 - **[Free Starter ZIP ($0)](https://sovereign2725.gumroad.com/l/claude-cursor-skills-starter)** — Offline installer + lean `CLAUDE.md` template.
 - **[UNSLOP Botanical & Seoul UI/Copy Pro Kit ($19)](https://sovereign2725.gumroad.com/l/unslop-ui-pro)** — 12 design-system & conversion skills + 6 warm editorial HTML/Tailwind SaaS templates + `unslop_auditor.py` CLI.
 - **[Solo Founder AI OS ($49)](https://sovereign2725.gumroad.com/l/solo-founder-ai-os)** — All 25+ skills + `token_diet_analyzer.py` CLI + `multi_model_council.py` 3-model adversarial red-team CLI.
+
+## New in v10.5: Deterministic `PostToolUse` Botanical Lint Hook (`exit code 2`)
+
+Prompt instructions fade after turn 10. Drop `.claude/settings.json` + `.claude/hooks/botanical_unslop_hook.py` into any repo so Claude Code or Cursor automatically **blocks** (`exit code 2`) pitch-black `bg-zinc-950` `shadcn` clones, purple neon gradients, and mechanical em-dashes (`—`), feeding warm **Oat-Linen (`#F7F5EF`) & Deep-Olive (`#2A3326`)** Semantic Token prescriptions back to the agent before completion.
+
+- **Interactive Exit-2 -> Exit-0 Browser Simulator**: [https://irsovereigngroup.github.io/#hook](https://irsovereigngroup.github.io/#hook)
