@@ -1,0 +1,16 @@
+{
+  "name": "claude-cursor-founder-skills",
+  "description": "5 daily-driver skills (/unslop-ui, /token-diet, /grill-prd, /ship-audit, /viral-hook) for Claude Code, Cursor, Copilot & Gemini CLI.",
+  "owner": {
+    "name": "IR Sovereign Group",
+    "url": "https://irsovereigngroup.github.io"
+  },
+  "plugins": [
+    {
+      "name": "founder-skills",
+      "description": "Kill purple AI UI slop, cut context token burn by 60%, and align specs in 3 minutes.",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}
