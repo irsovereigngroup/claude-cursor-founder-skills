@@ -1,0 +1,9 @@
+{
+  "name": "founder-skills",
+  "version": "1.0.0",
+  "description": "5 daily-driver skills (/unslop-ui, /token-diet, /grill-prd, /ship-audit, /viral-hook) by IR Sovereign Group.",
+  "homepage": "https://irsovereigngroup.github.io",
+  "repository": "https://github.com/irsovereigngroup/claude-cursor-founder-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
