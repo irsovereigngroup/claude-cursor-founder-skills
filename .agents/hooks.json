@@ -1,0 +1,30 @@
+{
+  "atelier-self-evolution-and-qa": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "if [ -f hooks/agy_hook_bridge.py ]; then exec python3 hooks/agy_hook_bridge.py session-start; elif [ -f .agents/hooks/agy_hook_bridge.py ]; then exec python3 .agents/hooks/agy_hook_bridge.py session-start; else exec python3 ~/.gemini/skills/self-evolution-engine/scripts/agy_hook_bridge.py session-start; fi",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_to_file|replace_file_content|multi_replace_file_content|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f hooks/agy_hook_bridge.py ]; then exec python3 hooks/agy_hook_bridge.py pre-tool; elif [ -f .agents/hooks/agy_hook_bridge.py ]; then exec python3 .agents/hooks/agy_hook_bridge.py pre-tool; else exec python3 ~/.gemini/skills/self-evolution-engine/scripts/agy_hook_bridge.py pre-tool; fi",
+            "timeout": 12
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "if [ -f hooks/agy_hook_bridge.py ]; then exec python3 hooks/agy_hook_bridge.py stop; elif [ -f .agents/hooks/agy_hook_bridge.py ]; then exec python3 .agents/hooks/agy_hook_bridge.py stop; else exec python3 ~/.gemini/skills/self-evolution-engine/scripts/agy_hook_bridge.py stop; fi",
+        "timeout": 15
+      }
+    ]
+  }
+}

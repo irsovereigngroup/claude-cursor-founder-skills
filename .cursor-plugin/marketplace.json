@@ -1,15 +1,19 @@
 {
   "name": "claude-cursor-founder-skills",
-  "description": "5 daily-driver skills (/unslop-ui, /token-diet, /grill-prd, /ship-audit, /viral-hook) for Claude Code, Cursor, Copilot & Gemini CLI.",
+  "version": "10.9.0",
+  "description": "Botanical OKLCH Design Tokens, AgentShield Security Doctor, Surgical Diff Guard, MCP Grep Router, and 4-IDE physical hooks for Cursor, Claude Code, OpenAI Codex, and Google Antigravity.",
   "owner": {
     "name": "IR Sovereign Group",
     "url": "https://irsovereigngroup.github.io"
   },
+  "metadata": {
+    "version": "10.9.0"
+  },
   "plugins": [
     {
-      "name": "founder-skills",
-      "description": "Kill purple AI UI slop, cut context token burn by 60%, and align specs in 3 minutes.",
-      "version": "1.0.0",
+      "name": "atelier-unslop-founder-os",
+      "description": "Enforce Oat-Linen OKLCH tokens, block synthetic UI slop and test deletions with Exit-Code-2 hooks, and cut context token burn by 62%-88%.",
+      "version": "10.9.0",
       "source": "./"
     }
   ]

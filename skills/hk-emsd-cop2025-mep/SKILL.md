@@ -12,7 +12,7 @@ When reviewing Hong Kong Building Services (BS / MEP) calculations, site T&C rec
    - **Code 26T (MiMEP)**: Factory test certificates NEVER waive on-site post-assembly verification of cross-module interconnections, polarity, and protective conductor continuity.
    - **Code 26I (Lightning Protection)**: Disconnect the Main Earthing Terminal (MET) test link BEFORE measuring independent earth electrode resistance (must be <= 10 Ohm) to avoid parallel false-low readings.
    - **Code 6B / 26K**: Verify AFDD arc-fault protection applicability on high-risk single-phase final circuits.
-   - **Transformer Prospective Short-Circuit Current**: For a 1500 kVA, 380V, Z=6% transformer, `I_sc = (1500000 / (sqrt(3)*380)) / 0.06 = 37.98 kA` — specifying a 31.5 kA main switchboard is an instant safety failure (require >= 40 kA / 50 kA rated busbar & ACB).
+   - **Transformer Prospective Short-Circuit Current**: For a 1500 kVA, 380V, Z=6% transformer, `I_sc = (1500000 / (sqrt(3)*380)) / 0.06 = 37.98 kA`; specifying a 31.5 kA main switchboard is an instant safety failure (require >= 40 kA / 50 kA rated busbar & ACB).
 2. **Cap. 618, Cap. 56 & WSD Site T&C**:
    - **Cap. 618**: Escalators require thorough examination every **6 months**; lifts every **12 months**. Reportable incidents require **4-hour notification** and **24-hour written report**.
    - **Cap. 56**: Steam boilers every **14 months**; air receivers every **26 months**.

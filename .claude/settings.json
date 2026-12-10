@@ -1,5 +1,16 @@
 {
   "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Grep",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .claude/hooks/mcp_grep_router.py"
+          }
+        ]
+      }
+    ],
     "PostToolUse": [
       {
         "matcher": "Write|Edit|MultiEdit",
@@ -17,6 +28,10 @@
           {
             "type": "command",
             "command": "python3 .claude/hooks/stop_verify_gate.py"
+          },
+          {
+            "type": "command",
+            "command": "python3 .claude/hooks/surgical_diff_guard.py"
           }
         ]
       }

@@ -1,0 +1,9 @@
+{
+  "name": "atelier-unslop-founder-os",
+  "displayName": "Atelier Unslop Botanical OKLCH & 4-IDE QA Harness",
+  "version": "10.9.0",
+  "author": "IR Sovereign Group",
+  "description": "Enforces Oat-Linen & Deep-Olive OKLCH Design Tokens, AgentShield Security Doctor, Surgical Diff Guard, and 4-IDE physical hooks across Cursor, Claude Code, OpenAI Codex, and Google Antigravity.",
+  "rules": [".cursor/rules/botanical-seoul.mdc"],
+  "hooks": ".cursor/hooks.json"
+}

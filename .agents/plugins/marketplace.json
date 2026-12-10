@@ -5,14 +5,15 @@
     "url": "https://irsovereigngroup.github.io"
   },
   "metadata": {
-    "description": "Botanical & Seoul OKLCH Design Tokens, PostToolUse/Stop Exit-2 Hooks, CLAUDE.md Doctor, and RTK Output Compressor for Claude Code, Cursor & Codex",
-    "version": "10.8.0"
+    "description": "Botanical & Seoul OKLCH Design Tokens, 4-IDE Physical Hooks (Claude Code, Cursor, Codex, Google Antigravity Protojson), AgentShield CLAUDE.md Doctor, Surgical Diff Guard, MCP Grep Router, and RTK Compressor",
+    "version": "10.9.0"
   },
   "plugins": [
     {
       "name": "founder-unslop-and-token-os",
+      "version": "10.9.0",
       "source": "./",
-      "description": "Enforces Oat-Linen & Deep-Olive DESIGN.md tokens via Exit-2 hooks, audits CLAUDE.md defiance, and cuts CLI/context token burn 62%."
+      "description": "Enforces Oat-Linen & Deep-Olive DESIGN.md tokens via 4-IDE hooks, runs AgentShield security audits, blocks test deletions via Surgical Diff Guard, and cuts CLI/context token burn 62%-88%."
     }
   ]
 }

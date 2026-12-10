@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      { "command": "python3 .claude/hooks/botanical_unslop_hook.py" }
+    ],
+    "afterFileEdit": [
+      { "command": "python3 .claude/hooks/botanical_unslop_hook.py" }
+    ],
+    "stop": [
+      { "command": "python3 .claude/hooks/stop_verify_gate.py" },
+      { "command": "python3 .claude/hooks/surgical_diff_guard.py" }
+    ]
+  }
+}

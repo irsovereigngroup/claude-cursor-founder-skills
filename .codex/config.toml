@@ -1,0 +1,2 @@
+# OpenAI Codex CLI workspace fallback configuration (v10.9)
+project_doc_fallback_filenames = ["CLAUDE.md"]

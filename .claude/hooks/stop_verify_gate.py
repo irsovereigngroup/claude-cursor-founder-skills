@@ -8,8 +8,18 @@ incomplete bilingual labels, or synthetic dark/neon slop). Respects stop_hook_ac
 """
 import json, pathlib, re, sys
 
+def _read_stdin_safe() -> str:
+    if sys.stdin.isatty():
+        return '{}'
+    try:
+        import select
+        rlist, _, _ = select.select([sys.stdin], [], [], 0.2)
+        return sys.stdin.read() if rlist else '{}'
+    except Exception:
+        return sys.stdin.read()
+
 def main():
-    raw = sys.stdin.read() if not sys.stdin.isatty() else '{}'
+    raw = _read_stdin_safe()
     try:
         payload = json.loads(raw or '{}')
     except Exception:
