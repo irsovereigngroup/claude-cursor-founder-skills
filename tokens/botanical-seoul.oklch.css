@@ -1,0 +1,25 @@
+/* IR Sovereign Botanical & Seoul Editorial Tokens (Tailwind v4 @theme + OKLCH + :root) */
+/* Inspired by European dappled leaf-light & Seoul Hannam-dong / Seongsu-dong concept boutiques */
+:root {
+  --token-bg-canvas: oklch(0.968 0.009 88.5);   /* #F7F5EF Oat Linen */
+  --token-bg-surface: oklch(0.988 0.005 88.5);  /* #FCFBF8 Warm Ivory */
+  --token-ink-primary: oklch(0.305 0.028 136.0);/* #2A3326 Deep Olive Ink */
+  --token-ink-muted: oklch(0.452 0.032 135.5);  /* #4D5B46 Olive Shade */
+  --token-accent-sage: oklch(0.625 0.038 135.0);/* #7E8F75 Eucalyptus Sage */
+  --token-accent-terra: oklch(0.558 0.082 40.5);/* #9E6752 Terracotta */
+  --token-border-stone: oklch(0.875 0.016 84.0);/* #DCD6C8 Sand Limestone */
+  --token-radius-card: 4px;
+  --token-radius-arch: 120px 120px 6px 6px;
+  --token-font-display: 'Baskerville', 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+  --token-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@theme {
+  --color-atelier-canvas: var(--token-bg-canvas);
+  --color-atelier-surface: var(--token-bg-surface);
+  --color-atelier-ink: var(--token-ink-primary);
+  --color-atelier-sage: var(--token-accent-sage);
+  --color-atelier-terra: var(--token-accent-terra);
+  --color-atelier-stone: var(--token-border-stone);
+  --font-display: var(--token-font-display);
+}
