@@ -1,0 +1,7 @@
+---
+description: Enforce European Botanical & Korean Hannam-dong Oat-Linen OKLCH Design Tokens and ban Gen-1 neon / Gen-2 dark shadcn slop
+globs: ["**/*.tsx", "**/*.jsx", "**/*.html", "**/*.vue", "**/*.svelte", "**/*.css"]
+alwaysApply: true
+---
+
+Use semantic tokens from `tokens/botanical-seoul.oklch.css` and `DESIGN.md` (`#F7F5EF` Oat Linen canvas, `#FCFBF8` surface, `#2A3326` Deep Olive ink, `#DCD6C8` 1px stone border, weight-400 classical serif H1, 4px radius). Do not generate `bg-zinc-950` dark Bento grids, purple-pink neon gradients, glowing `rounded-full` status pills, or mechanical em-dashes.
