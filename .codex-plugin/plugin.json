@@ -1,0 +1,9 @@
+{
+  "name": "ir-sovereign-founder-skills",
+  "version": "10.8.0",
+  "description": "Deterministic UI Unslop + Stop-Hook Verification + CLAUDE.md/AGENTS.md Doctor + RTK Output Compressor",
+  "skills": [
+    "skills/claude-md-doctor",
+    "skills/rtk-output-compressor"
+  ]
+}
