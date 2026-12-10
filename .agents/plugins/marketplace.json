@@ -1,0 +1,18 @@
+{
+  "name": "ir-sovereign-founder-skills",
+  "owner": {
+    "name": "IR Sovereign Group",
+    "url": "https://irsovereigngroup.github.io"
+  },
+  "metadata": {
+    "description": "Botanical & Seoul OKLCH Design Tokens, PostToolUse/Stop Exit-2 Hooks, CLAUDE.md Doctor, and RTK Output Compressor for Claude Code, Cursor & Codex",
+    "version": "10.8.0"
+  },
+  "plugins": [
+    {
+      "name": "founder-unslop-and-token-os",
+      "source": "./",
+      "description": "Enforces Oat-Linen & Deep-Olive DESIGN.md tokens via Exit-2 hooks, audits CLAUDE.md defiance, and cuts CLI/context token burn 62%."
+    }
+  ]
+}
